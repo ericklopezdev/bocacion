@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorBackground"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/tvHomeAdminTitle"
+        style="?attr/textAppearanceHeadlineLarge"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/home_admin_title"
+        android:textColor="?attr/colorOnBackground"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <GridLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="28dp"
+        android:columnCount="2"
+        android:rowGap="16dp"
+        android:columnGap="16dp"
+        app:layout_constraintTop_toBottomOf="tvHomeAdminTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnProductos"
+            style="@style/Widget.Proyecto.Button"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:text="@string/admin_productos" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnReportes"
+            style="@style/Widget.Proyecto.Button"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:text="@string/admin_reportes" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnComparativas"
+            style="@style/Widget.Proyecto.Button"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:text="@string/admin_comparativas" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnUsuarios"
+            style="@style/Widget.Proyecto.Button"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:text="@string/admin_usuarios" />
+
+    </GridLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

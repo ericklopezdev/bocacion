@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- PERMISOS IMPORTANTES -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Proyecto"
+        tools:targetApi="31">
+
+        <!-- 🔔 FIREBASE MESSAGING SERVICE -->
+        <service
+            android:name=".notifications.FirebaseMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+
+        <!-- 🟢 ACTIVIDADES AUTH -->
+        <activity android:name=".ui.auth.RegisterActivity" />
+        <activity android:name=".ui.auth.LoginActivity" />
+        <activity android:name=".ui.auth.RecoverPasswordActivity" />
+        <activity android:name=".ui.auth.ConfirmEmailActivity" />
+
+        <!-- 🟢 ESTUDIANTE -->
+        <activity android:name=".ui.estudiante.HomeEstudianteActivity" />
+        <activity android:name=".ui.estudiante.MenuActivity" />
+        <activity android:name=".ui.estudiante.DetalleProductoActivity" />
+        <activity android:name=".ui.estudiante.CarritoActivity" />
+        <activity android:name=".ui.estudiante.PagoActivity" />
+        <activity android:name=".ui.estudiante.EstadoPedidoActivity" />
+        <activity android:name=".ui.estudiante.HistorialActivity" />
+        <activity android:name=".ui.estudiante.CalificarActivity" />
+        <activity android:name=".ui.estudiante.PerfilActivity" />
+
+        <!-- 🟢 EMPLEADO -->
+        <activity android:name=".ui.empleado.HomeEmpleadoActivity" />
+        <activity android:name=".ui.empleado.PedidosPendientesActivity" />
+        <activity android:name=".ui.empleado.DetallePedidoEmpleadoActivity" />
+        <activity android:name=".ui.empleado.HistorialEmpleadoActivity" />
+
+        <!-- 🟢 ADMIN -->
+        <activity android:name=".ui.admin.HomeAdminActivity" />
+        <activity android:name=".ui.admin.GestionProductosActivity" />
+        <activity android:name=".ui.admin.ReportesActivity" />
+        <activity android:name=".ui.admin.ComparativasActivity" />
+        <activity android:name=".ui.admin.GestionUsuariosActivity" />
+
+        <!-- 🟢 THEME -->
+        <activity android:name=".ui.theme.ThemeToggleActivity" />
+
+        <!-- 🟢 MAIN (LAUNCHER) -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+    </application>
+
+</manifest>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "298468623073",
+    "project_id": "bocacion-app",
+    "storage_bucket": "bocacion-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:298468623073:android:09366864fcc76ee5c3ada0",
+        "android_client_info": {
+          "package_name": "com.capstone.bocacion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwyf-y4YoPLGDD9SZ0j-HquN3Vy6bxpZk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

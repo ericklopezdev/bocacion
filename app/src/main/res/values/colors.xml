@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light theme palette -->
+    <color name="md_theme_light_primary">#0F766E</color>
+    <color name="md_theme_light_onPrimary">#FFFFFFFF</color>
+    <color name="md_theme_light_primaryContainer">#BCEAD8</color>
+    <color name="md_theme_light_onPrimaryContainer">#00201C</color>
+    <color name="md_theme_light_secondary">#4B9C95</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_secondaryContainer">#CFE9E3</color>
+    <color name="md_theme_light_onSecondaryContainer">#00201C</color>
+    <color name="md_theme_light_background">#F5FBFB</color>
+    <color name="md_theme_light_surface">#FFFFFF</color>
+    <color name="md_theme_light_surfaceTint">#0F766E</color>
+    <color name="md_theme_light_onBackground">#10201F</color>
+    <color name="md_theme_light_onSurface">#10201F</color>
+    <color name="md_theme_light_error">#BA1A1A</color>
+    <color name="md_theme_light_onError">#FFFFFF</color>
+    <color name="md_theme_light_outline">#4F6361</color>
+
+    <!-- Dark theme palette -->
+    <color name="md_theme_dark_primary">#7DCEC7</color>
+    <color name="md_theme_dark_onPrimary">#003732</color>
+    <color name="md_theme_dark_primaryContainer">#00504A</color>
+    <color name="md_theme_dark_onPrimaryContainer">#BCEAD8</color>
+    <color name="md_theme_dark_secondary">#78C5BA</color>
+    <color name="md_theme_dark_onSecondary">#003733</color>
+    <color name="md_theme_dark_secondaryContainer">#1E524D</color>
+    <color name="md_theme_dark_onSecondaryContainer">#CFE9E3</color>
+    <color name="md_theme_dark_background">#061818</color>
+    <color name="md_theme_dark_surface">#0F2B2A</color>
+    <color name="md_theme_dark_surfaceTint">#7DCEC7</color>
+    <color name="md_theme_dark_onBackground">#E0F3F2</color>
+    <color name="md_theme_dark_onSurface">#E0F3F2</color>
+    <color name="md_theme_dark_error">#FFB4AB</color>
+    <color name="md_theme_dark_onError">#690005</color>
+    <color name="md_theme_dark_outline">#5B7675</color>
+
+    <!-- Accent palette -->
+    <color name="blue_green_200">#9DD8D3</color>
+    <color name="blue_green_500">#0E7C79</color>
+    <color name="blue_green_700">#0B5C59</color>
+    <color name="mint_100">#D7F2EE</color>
+    <color name="mint_300">#7CD5CC</color>
+
+    <!-- Neutral and support -->
+    <color name="surface_card">#F7FEFD</color>
+    <color name="surface_card_dark">#132D2C</color>
+    <color name="outline_soft">#80FFFFFF</color>
+    <color name="transparent_white_16">#28FFFFFF</color>
+</resources>

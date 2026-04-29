@@ -1,0 +1,91 @@
+<resources>
+    <string name="app_name">Proyecto</string>
+    <string name="app_title">Bocación</string>
+    <string name="main_welcome">Bienvenido a Bocación</string>
+    <string name="main_subtitle">Experiencia fresca y moderna en tonos azul verdoso</string>
+    <string name="button_toggle_theme">Cambiar tema</string>
+    <string name="theme_mode_light">Tema claro</string>
+    <string name="theme_mode_dark">Tema oscuro</string>
+    <string name="theme_mode_description">Activa el modo oscuro o claro con un toque.</string>
+    <string name="theme_status_light">Modo claro activado</string>
+    <string name="theme_status_dark">Modo oscuro activado</string>
+
+    <string name="home_estudiante_title">Panel Estudiante</string>
+    <string name="home_estudiante_menu">Explorar menú</string>
+    <string name="home_estudiante_carrito">Ver carrito</string>
+    <string name="home_estudiante_historial">Historial</string>
+    <string name="home_estudiante_perfil">Perfil</string>
+
+    <string name="menu_title">Menú de productos</string>
+    <string name="detalle_producto_title">Detalle del producto</string>
+    <string name="detalle_producto_add">Agregar al carrito</string>
+    <string name="carrito_title">Carrito de compras</string>
+    <string name="carrito_pagar">Pagar ahora</string>
+    <string name="pago_title">Pago seguro</string>
+    <string name="pago_codigo_hint">Código de pago</string>
+    <string name="pago_confirmar">Confirmar pago</string>
+    <string name="estado_pedido_title">Estado del pedido</string>
+    <string name="historial_title">Historial de pedidos</string>
+    <string name="perfil_title">Mi perfil</string>
+    <string name="calificar_title">Calificar producto</string>
+    <string name="calificar_comentario_hint">Escribe tu comentario</string>
+    <string name="calificar_enviar">Enviar calificación</string>
+
+    <string name="home_empleado_title">Panel Empleado</string>
+    <string name="empleado_pedidos">Pedidos pendientes</string>
+    <string name="empleado_historial">Historial atendido</string>
+    <string name="pedidos_pendientes_title">Pedidos pendientes</string>
+    <string name="historial_empleado_title">Historial de entregas</string>
+    <string name="detalle_pedido_empleado_title">Acciones del pedido</string>
+    <string name="detalle_pedido_aceptar">Aceptar</string>
+    <string name="detalle_pedido_rechazar">Rechazar</string>
+    <string name="detalle_pedido_listo">Listo</string>
+
+    <string name="home_admin_title">Panel Administrador</string>
+    <string name="admin_productos">Gestionar productos</string>
+    <string name="admin_reportes">Ver reportes</string>
+    <string name="admin_comparativas">Comparativas</string>
+    <string name="admin_usuarios">Gestionar usuarios</string>
+    <string name="reportes_title">Reporte de actividad</string>
+    <string name="comparativas_title">Comparativas de uso</string>
+    <string name="usuarios_title">Usuarios registrados</string>
+
+    <string name="gestion_productos_title">Registrar producto</string>
+    <string name="input_nombre">Nombre del producto</string>
+    <string name="input_descripcion">Descripción</string>
+    <string name="input_precio">Precio</string>
+    <string name="input_stock">Stock</string>
+    <string name="input_tipo">Tipo</string>
+    <string name="button_guardar">Guardar producto</string>
+
+    <string name="login_title">Iniciar sesión</string>
+    <string name="login_email_hint">Correo electrónico o usuario</string>
+    <string name="login_password_hint">Contraseña</string>
+    <string name="login_button">Entrar</string>
+    <string name="login_register">Registrarme</string>
+    <string name="login_recover">Recuperar contraseña</string>
+
+    <string name="register_title">Crear cuenta</string>
+    <string name="register_nombres_hint">Nombres</string>
+    <string name="register_apellidos_hint">Apellidos</string>
+    <string name="register_correo_hint">Correo electrónico</string>
+    <string name="register_telefono_hint">Teléfono</string>
+    <string name="register_dni_hint">DNI</string>
+    <string name="register_password_hint">Contraseña</string>
+    <string name="register_confirm_password_hint">Confirmar contraseña</string>
+    <string name="register_button">Registrar cuenta</string>
+
+    <string name="recover_title">Recuperar contraseña</string>
+    <string name="recover_email_hint">Correo electrónico</string>
+    <string name="recover_button">Enviar enlace</string>
+
+    <string name="confirm_email_title">Confirmar correo</string>
+    <string name="confirm_email_message">Revisa tu correo para confirmar tu cuenta.</string>
+
+    <string name="item_status">Estado</string>
+    <string name="item_total">Total</string>
+    <string name="item_stock">Stock</string>
+    <string name="item_quantity">Cantidad</string>
+    <string name="item_price">Precio</string>
+    <string name="item_date">Fecha</string>
+</resources>
